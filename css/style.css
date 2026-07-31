@@ -1,0 +1,179 @@
+body{
+    background:#111;
+    color:white;
+    font-family:Arial, sans-serif;
+}
+
+header{
+    background:#e50914;
+    padding:20px;
+    text-align:center;
+}
+
+
+input{
+
+padding:10px;
+width:250px;
+
+}
+
+
+
+.banner{
+
+height:300px;
+padding:40px;
+
+background:
+linear-gradient(
+rgba(0,0,0,.7),
+rgba(0,0,0,.7)
+),
+url("../images/background.jpg");
+
+background-size:cover;
+
+}
+
+
+
+button{
+
+background:#e50914;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:5px;
+
+}
+
+
+
+.title{
+
+margin:20px;
+
+}
+
+
+
+.movies{
+
+display:flex;
+gap:20px;
+padding:20px;
+
+}
+
+
+
+.card{
+
+background:#222;
+padding:15px;
+width:250px;
+
+}
+
+
+
+.card img{
+
+width:100%;
+
+}
+.login-box{
+    width:350px;
+    margin:100px auto;
+    background:#222;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.login-box input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+.login-box button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    cursor:pointer;
+}
+
+.login-box h1{
+    color:#fff;
+}
+
+.admin-container{
+
+width:700px;
+
+margin:40px auto;
+
+background:#222;
+
+padding:30px;
+
+border-radius:10px;
+
+}
+
+.admin-container input,
+.admin-container textarea,
+.admin-container select{
+
+width:100%;
+
+padding:12px;
+
+margin:12px 0;
+
+background:#333;
+
+color:white;
+
+border:none;
+
+border-radius:5px;
+
+box-sizing:border-box;
+
+}
+
+.admin-container textarea{
+
+height:120px;
+
+resize:none;
+
+}
+
+.admin-container button{
+
+width:100%;
+
+padding:15px;
+
+font-size:18px;
+
+cursor:pointer;
+
+}
+
+label{
+
+display:block;
+
+margin-top:15px;
+
+font-weight:bold;
+
+}

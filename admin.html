@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎬 Movie Admin Dashboard</h1>
+</header>
+
+<div class="admin-container">
+
+<h2>Upload New Movie</h2>
+
+<input type="text" id="title" placeholder="Movie Title">
+
+<textarea id="description"
+placeholder="Movie Description"></textarea>
+
+<select id="category">
+    <option>Action</option>
+    <option>Crime</option>
+    <option>Drama</option>
+    <option>Thriller</option>
+    <option>Comedy</option>
+</select>
+
+<label>Movie Poster</label>
+
+<input type="file"
+id="poster"
+accept="image/*">
+
+<label>Movie Video</label>
+
+<input type="file"
+id="video"
+accept="video/*">
+
+<button id="uploadBtn">
+Upload Movie
+</button>
+
+<p id="status"></p>
+
+</div>
+
+<script type="module" src="js/upload.js"></script>
+
+</body>
+</html>
